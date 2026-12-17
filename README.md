@@ -4,8 +4,9 @@ I became interested in programming back in 2022, but I only managed to start my 
 
 Skills: C++ / Java / JavaScript (minimum)
 
-- 🔭 I’m currently working on this page. 
-- this is all. :(
+- ℹ️ I’m currently working on this page
+- ❄️ Happy New Year 🎄
+- this is all :(
 
 
 
